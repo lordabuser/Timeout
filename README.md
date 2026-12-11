@@ -1,1 +1,1 @@
-# Timeout
+# Timeout - a very powerful tool
